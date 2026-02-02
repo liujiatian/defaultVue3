@@ -1,0 +1,59 @@
+// /* 改变主题色变量 */
+// $--color-primary: #00BA74;
+
+// /* 改变 icon 字体路径变量，必需 */
+// $--font-path: '~element-ui/lib/theme-chalk/fonts';
+// .el-date-editor .el-range-separator{
+//     width: 7% !important;
+// }
+// @import "~element-ui/packages/theme-chalk/src/index";
+
+$--colors: (
+  'primary': (
+    'base': #2385FD,
+  ),
+  'success': (
+    'base': #21ba45,
+  ),
+  'warning': (
+    'base': #f2711c,
+  ),
+  'danger': (
+    'base': #db2828,
+  ),
+  'error': (
+    'base': #db2828,
+  ),
+  'info': (
+    'base': #42b8dd,
+  ),
+);
+// @forward 'element-plus/theme-chalk/src/common/var.scss' with (
+//   $colors: $--colors,
+//   $button-padding-horizontal: (
+//     'default': 50px,
+//   )
+// );
+// @use 'element-plus/theme-chalk/src/index.scss' as *;
+.el-tabs__item{
+  font-size: 15px;
+}
+.el-button.is-text{
+  padding: 1px 6px;
+}
+.el-button+.el-button{
+  margin-left: 8px;
+}
+.el-dialog{
+  padding: 0;
+}
+.el-dialog__body{
+  padding: 20px;
+}
+.el-drawer__header{
+  color: #222222;
+  margin-bottom: 0px;
+}
+.el-drawer__title{
+  font-size: 17px;
+}

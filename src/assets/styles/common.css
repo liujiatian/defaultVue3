@@ -1,0 +1,12 @@
+body {
+    font-size: 14px;
+    font-family: 'Microsoft Yahei', '微软雅黑', simsun, Arial;
+}
+
+html,
+body,
+#app {
+    height: 100%;
+    background: #fff;
+    ;
+}
